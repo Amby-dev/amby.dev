@@ -1,15 +1,13 @@
 <template>
   <section class="hero">
-    <span class="hero-label">Backend Developer</span>
+    <span class="hero-label">Fullstack Developer</span>
     <h1>Andy Franklin</h1>
     <p class="hero-desc">
-      Building tools for productivity and finance — backend-first,
-      with a focus on clean architecture and practical problem-solving.
+        I like building things that work well, writing code that's easy to come back to, and always learning something new.
     </p>
     <div class="hero-links">
       <a href="#projects" class="primary">View Projects</a>
-      <a href="https://github.com/yourusername" target="_blank">GitHub &rarr;</a>
-      <a href="mailto:andyfranklin1993@gmail.com">Email &rarr;</a>
+      <a href="https://github.com/Amby-dev" target="_blank">GitHub &rarr;</a>
     </div>
     <div class="scroll-hint">
       <div class="scroll-line"></div>

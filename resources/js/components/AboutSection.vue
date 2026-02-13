@@ -3,13 +3,13 @@
     <div class="section-label">About</div>
     <div class="about-content reveal" ref="content">
       <p>
-        I'm a backend developer with <strong>8 years' experience</strong> building
+        I'm a fullstack developer with a backend focus and <strong>8 years' experience</strong> building
         web applications in the marketing and financial industries. My day-to-day
-        is PHP and Laravel — architecting scalable systems, optimising queries, and
+        is PHP and Laravel, architecting scalable systems, optimising queries, and
         working with real-time data processing at scale.
       </p>
       <p>
-        Outside of work, I build tools that interest me — whether that's a
+        Outside of work, I build tools that interest me, whether that's a
         full-stack onboarding app or a stock data analysis tool. I like solving
         problems cleanly and learning by building.
       </p>
@@ -30,7 +30,7 @@ const content = ref(null);
 
 const details = [
   { label: 'Location', value: 'Ayr, Scotland' },
-  { label: 'Education', value: 'BSc Web & Mobile Dev (First Class) — UWS' },
+  { label: 'Education', value: 'BSc Web & Mobile Dev (First Class)' },
   { label: 'Experience', value: '8+ years' },
 ];
 

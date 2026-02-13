@@ -2,8 +2,8 @@
   <footer>
     <span>&copy; 2026 Andy Franklin</span>
     <nav>
-      <a href="https://github.com/yourusername">GitHub</a>
-      <a href="mailto:andyfranklin1993@gmail.com">Email</a>
+      <a href="https://github.com/Amby-dev">GitHub</a>
+      <a href="https://uk.linkedin.com/in/ambyfranklin">LinkedIn</a>
     </nav>
   </footer>
 </template>

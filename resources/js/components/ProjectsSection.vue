@@ -25,7 +25,8 @@ const projects = [
       'A full-stack onboarding application with customisable checklists and user progress tracking. Designed to guide new users through setup workflows with a step-by-step interface.',
     tags: ['Symfony', 'React'],
     actions: [
-      { label: 'Visit', url: 'https://checklistsmadesimple.com' },
+      { label: 'Read more', route: '/projects/checklist' },
+      { label: 'Visit', url: 'https://checklistsmadesimple.com', external: true },
     ],
     image: '/static/checklistsmadesimple.png',
   },
@@ -35,7 +36,7 @@ const projects = [
       'A personal tool for analysing financial stock data, integrating with external APIs for market data and experimenting with hyper-parameter optimisation for analysis models.',
     tags: ['Symfony', 'React', 'Python'],
     actions: [
-      { label: 'Read more', url: '#' },
+      { label: 'Read more', route: '/projects/stock-analysis' },
     ],
     image: '/static/tgcstockscreener.png',
   },
@@ -45,8 +46,8 @@ const projects = [
       'A conversational RAG app that crawls knowledge sources, generates vector embeddings via OpenAI, and stores them in PostgreSQL with pgvector for semantic retrieval. Users can chat with an AI assistant that provides contextual answers grounded in the knowledge base.',
     tags: ['Laravel', 'Livewire', 'OpenAI API'],
     actions: [
-      { label: 'GitHub', url: 'https://github.com/Amby-dev/livewire-rag' },
-      { label: 'Read more', url: '#' },
+        { label: 'Read more', route: '/projects/knowledge-base' },
+        { label: 'GitHub', url: 'https://github.com/Amby-dev/livewire-rag', external: true },
     ],
     image: '/static/livewire-rag.png',
   },

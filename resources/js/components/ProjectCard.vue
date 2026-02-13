@@ -7,12 +7,20 @@
         <span class="tag" v-for="tag in tags" :key="tag">{{ tag }}</span>
       </div>
       <div class="project-actions">
-        <a
-          v-for="action in actions"
-          :key="action.label"
-          :href="action.url"
-          class="project-action"
-        >{{ action.label }} &rarr;</a>
+        <template v-for="action in actions" :key="action.label">
+          <router-link
+            v-if="action.route"
+            :to="action.route"
+            class="project-action"
+          >{{ action.label }} &rarr;</router-link>
+          <a
+            v-else
+            :href="action.url"
+            :target="action.external ? '_blank' : undefined"
+            :rel="action.external ? 'noopener noreferrer' : undefined"
+            class="project-action"
+          >{{ action.label }} &rarr;</a>
+        </template>
       </div>
     </div>
     <div class="project-image">
